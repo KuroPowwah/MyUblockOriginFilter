@@ -10,4 +10,4 @@ v21.kuramanime.how##.floating__footer
 ! December 16, 2026 https://www.rbtvplus19.skin
 ! This is a dynamic filter since ads link change on different stream
 ##[class*="flss"]
-##[class*="flss"]
+v21.kuramanime.how##[class*="flss"]
