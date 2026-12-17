@@ -6,3 +6,7 @@ v21.kuramanime.how###aboveEpisodeListBannerSection
 v21.kuramanime.how###abovePlayerBannerSection
 v21.kuramanime.how###aboveDownloadBannerSection
 v21.kuramanime.how##.floating__footer
+
+! December 16, 2026 https://www.rbtvplus19.skin
+! This is a dynamic filter since ads link change on different stream
+##[class*="flss"]
