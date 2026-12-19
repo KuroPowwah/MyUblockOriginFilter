@@ -1,11 +1,11 @@
 ! May 23, 2026 https://v18.kuramanime.ing
-! December 16, 2026 Migrate to https://v21.kuramanime.how
-v*.kuramanime.*###headerBannerSection
-v*.kuramanime.*###aboveListBannerSection
-v*.kuramanime.*###aboveEpisodeListBannerSection
-v*.kuramanime.*###abovePlayerBannerSection
-v*.kuramanime.*###aboveDownloadBannerSection
-v*.kuramanime.*##.floating__footer
+! December 20, 2026 Migrate to https://v21.kuramanime.how and make domain dynamic
+v21.kuramanime.*###headerBannerSection
+v21.kuramanime.*###aboveListBannerSection
+v21.kuramanime.*###aboveEpisodeListBannerSection
+v21.kuramanime.*###abovePlayerBannerSection
+v21.kuramanime.*###aboveDownloadBannerSection
+v21.kuramanime.*##.floating__footer
 
 ! December 16, 2026 https://www.rbtvplus19.skin
 ! This is a dynamic filter since ads link change on different stream
