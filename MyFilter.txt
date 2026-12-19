@@ -1,11 +1,11 @@
 ! May 23, 2026 https://v18.kuramanime.ing
 ! December 16, 2026 Migrate to https://v21.kuramanime.how
-v21.kuramanime.how###headerBannerSection
-v21.kuramanime.how###aboveListBannerSection
-v21.kuramanime.how###aboveEpisodeListBannerSection
-v21.kuramanime.how###abovePlayerBannerSection
-v21.kuramanime.how###aboveDownloadBannerSection
-v21.kuramanime.how##.floating__footer
+v*.kuramanime.*###headerBannerSection
+v*.kuramanime.*###aboveListBannerSection
+v*.kuramanime.*###aboveEpisodeListBannerSection
+v*.kuramanime.*###abovePlayerBannerSection
+v*.kuramanime.*###aboveDownloadBannerSection
+v*.kuramanime.*##.floating__footer
 
 ! December 16, 2026 https://www.rbtvplus19.skin
 ! This is a dynamic filter since ads link change on different stream
